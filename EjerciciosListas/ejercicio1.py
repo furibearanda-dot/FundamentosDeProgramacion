@@ -1,2 +1,2 @@
-subjects = ["Matemáticas", "Física", "Química", "Historia", "Lengua"]
-print(subjects)
+sujetos = ["Matemáticas", "Física", "Química", "Historia", "Lengua"]
+print(sujetos)
